@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="apps/desktop/build/icon.png" alt="Deva" width="112" height="112" />
+<img src="desktop/build/icon.png" alt="Deva" width="112" height="112" />
 
 # Deva
 
